@@ -6,6 +6,8 @@
   <a href="https://github.com/unioneon/YouTube-Marquee-Cyr/releases/latest/download/YouTubeMarqueeCyr-6-TTF.zip"><strong>Download all 6 weights · ZIP</strong></a>　 · 　<a href="./fonts">Browse individual TTF files</a>
 </p>
 
+**Try it on YouTube** · [TypeSwitch](https://github.com/unioneon/TypeSwitch) loads all six weights directly in your browser. Choose a title weight and save it for the site without installing any TTF files on your computer.
+
 I added all 33 uppercase and 33 lowercase letters of the Russian alphabet to **YouTube Marquee**, including Ё and ё. I wanted video titles to keep the same look and feel when switching from English to Russian.
 
 > **For non-commercial use only.** This is an independent project to add Cyrillic support. I do not represent YouTube or Google and claim no rights to the YouTube trademark.
